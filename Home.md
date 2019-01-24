@@ -1,6 +1,6 @@
 Aplicação de teste para empresa PROAUTO. (PHP / Laravel)
 
-Requisitos:
+**Requisitos:**
 - Criar sistema de autenticação
 - Autenticação deve utilizar como fatores o CPF e PLACA DO CARRO do usuário
 - Deve haver uma tela de visualização das informações do usuário:
