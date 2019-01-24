@@ -10,12 +10,12 @@ Requisitos:
  + Endereço
 - Usuário deve ter acesso apenas a alterar o Endereço
 
-Readme:
-Sistema desenvolvido em:
-UBUNTU 18.04.1 LTS
-MYSQL 5.7.24
-PHP 7.2.10
-LARAVEL 5.7.24 (Framework)
+- Readme:
++ Sistema desenvolvido em:
++ UBUNTU 18.04.1 LTS
++ MYSQL 5.7.24
++ PHP 7.2.10
++ LARAVEL 5.7.24 (Framework)
 
 1) Baixar projeto
 2) Instalar COMPOSER
